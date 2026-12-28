@@ -1,0 +1,9 @@
+WARNING: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.7.0
+Serial port /dev/ttyUSB0:
+
+ERROR: A fatal error occurred: Could not open /dev/ttyUSB0, the port is busy or doesn't exist.
+([Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such file or directory: '/dev/ttyUSB0')
+
+Hint: Check if the port is correct and ESP connected
+
